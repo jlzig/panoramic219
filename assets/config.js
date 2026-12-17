@@ -1,0 +1,18 @@
+/* Configuración de la web Panoramic 21:9
+   Estadísticas: Umami Cloud (sin cookies, sin banner).
+   Pega aquí el "Website ID" de tu sitio en https://cloud.umami.is
+   Mientras esté vacío no se carga nada ni se registra nada. */
+window.PANORAMIC_CONFIG = {
+  /* Aviso por email de fotos nuevas (follow.it).
+     Pega aquí la dirección "action" del formulario que te da follow.it
+     (algo como https://api.follow.it/subscription-form/XXXX/8).
+     Mientras esté vacío, el formulario no se muestra y solo queda el enlace RSS. */
+  notify: {
+    formAction: ""
+  },
+  analytics: {
+    provider: "umami",
+    websiteId: "46fa60cb-d55e-465f-940f-136ba4a7a21f",
+    src: "https://cloud.umami.is/script.js"
+  }
+};
