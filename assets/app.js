@@ -503,6 +503,19 @@
   (() => {
     const cfg = (window.PANORAMIC_CONFIG || {}).notify || {};
     const form = $("#notifyForm");
+    if (!cfg.formAction && cfg.pageUrl) {
+      // Suscripción en la página de follow.it (se abre en otra pestaña)
+      form.hidden = true;
+      const b = document.createElement("a");
+      b.className = "btn btn-primary";
+      b.href = cfg.pageUrl;
+      b.target = "_blank";
+      b.rel = "noopener";
+      b.textContent = "Avisarme por email";
+      b.addEventListener("click", () => stats.event("suscripcion_email"));
+      form.after(b);
+      return;
+    }
     if (!cfg.formAction) {
       form.hidden = true;
       $("#avisame .muted").textContent = "Suscríbete al feed RSS con tu lector de noticias y te llegará cada nueva panorámica.";

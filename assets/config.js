@@ -8,6 +8,7 @@ window.PANORAMIC_CONFIG = {
      (algo como https://api.follow.it/subscription-form/XXXX/8).
      Mientras esté vacío, el formulario no se muestra y solo queda el enlace RSS. */
   notify: {
+    pageUrl: "https://follow.it/panoramic-21-9",
     formAction: ""
   },
   analytics: {
