@@ -82,11 +82,7 @@ h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); line-height: 1.1; }
   position: absolute; top: 0; left: 0; height: 100%; width: auto; max-width: none;
   will-change: transform;
 }
-.hero-slide.on img { animation: heroPan var(--dur, 30s) linear infinite alternate; }
-@keyframes heroPan {
-  from { transform: translate3d(0, 0, 0) scale(1.04); }
-  to   { transform: translate3d(var(--pan, 0px), 0, 0) scale(1.04); }
-}
+
 .hero-shade {
   position: absolute; inset: 0; pointer-events: none;
   background:
@@ -184,7 +180,7 @@ h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); line-height: 1.1; }
 @media (max-width: 1000px) { .card.wide { grid-column: auto; grid-row: auto; aspect-ratio: 21 / 9; } }
 .card img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease), filter .6s; }
 .card img { transform: translate3d(var(--px, 0%), var(--py, 0%), 0) scale(var(--sc, 1)); transition: transform .9s var(--ease), filter .6s; }
-.card:hover, .card:focus-visible { --sc: 1.09; }
+
 .card::after {
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(0deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,0) 48%);
@@ -399,7 +395,7 @@ body.viewer-open { overflow: hidden; }
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
   transform: translate3d(var(--px, 0%), var(--py, 0%), 0) scale(var(--sc, 1.02)); transition: transform 1.2s var(--ease);
 }
-.route-play:hover { --sc: 1.1; }
+
 .route-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.1) 55%, rgba(0,0,0,.25) 100%); }
 .route-icon {
   position: absolute; top: 1rem; right: 1rem; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
@@ -477,3 +473,60 @@ body.viewer-open { overflow: hidden; }
 [hidden] { display: none !important; }
 .notify-inner > .btn { justify-self: start; }
 .views { color: var(--accent); }
+
+/* ==========================================================
+   La imagen manda: siempre entera, sin recortes ni movimiento
+   ========================================================== */
+.hero-slide img { object-fit: contain; }
+.card img, .route-cover { transform: none !important; }
+.card:hover img { filter: brightness(1.06); }
+
+/* Recorridos: la foto entera arriba y el texto debajo */
+.route, .route.first { width: clamp(280px, 30vw, 420px); }
+.route-play, .route.first .route-play { aspect-ratio: auto; height: auto; min-height: 0; display: flex; flex-direction: column; background: var(--bg-2); border: 1px solid var(--line); }
+.route-cover { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: contain; background: #000; }
+.route-shade { display: none; }
+.route-icon { top: .7rem; right: .7rem; width: 40px; height: 40px; background: rgba(0,0,0,.55); }
+.route-meta, .route-play:not(:has(.route-thumbs)) .route-meta { position: static; padding: 1rem 1.1rem .4rem; }
+.route-meta strong { font-size: 1.5rem; }
+.route-thumbs { position: static; padding: .3rem 1.1rem 1.1rem; }
+.route-play:hover { border-color: rgba(232,195,122,.5); }
+
+/* Mapa: el punto elegido late un momento */
+.leaflet-marker-icon.pulse .pin { animation: pinPulse 1.3s ease-out 2; border-color: var(--accent); }
+@keyframes pinPulse { 0% { box-shadow: 0 0 0 0 rgba(232,195,122,.8); } 100% { box-shadow: 0 0 0 22px rgba(232,195,122,0); } }
+.leaflet-marker-icon { cursor: zoom-in; }
+
+/* Portada en vertical: la panorámica entera arriba y el texto debajo */
+@media (orientation: portrait) {
+  .hero { height: auto; min-height: 0; display: flex; flex-direction: column; padding-top: 64px; }
+  .hero-slides { position: relative; inset: auto; width: 100%; aspect-ratio: 21 / 9; }
+  .hero-shade { display: none; }
+  .hero-content { position: static; padding: 1.6rem var(--pad) 1rem; max-width: none; }
+  .hero-dots { position: static; padding: 0 var(--pad) 1.6rem; }
+  .hero-caption { display: none; }
+  .scroll-cue { display: none; }
+}
+@media (max-width: 700px) {
+  .route, .route.first { width: 80vw; }
+}
+
+/* Portada: la panorámica arriba, entera; el texto debajo, sin taparla */
+.hero { height: 100svh; min-height: 520px; display: flex; flex-direction: column; padding-top: 64px; background: #000; }
+.hero-slides { position: relative; inset: auto; flex: 1 1 auto; min-height: 0; cursor: zoom-in; }
+.hero-shade, .hero-caption, .scroll-cue { display: none; }
+.hero-content {
+  position: static; max-width: none; padding: 1.2rem var(--pad) .6rem; animation: none;
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap;
+}
+.hero h1 { font-size: clamp(2rem, 3.4vw, 3.1rem); }
+.hero .lead { margin: .4rem 0 0; }
+.hero-actions { flex: none; }
+.hero-dots { position: static; padding: .6rem var(--pad) 1.4rem; }
+.hero .eyebrow strong { color: var(--text); font-weight: 600; }
+@media (orientation: portrait) {
+  .hero { height: auto; }
+  .hero-slides { flex: none; aspect-ratio: 21 / 9; }
+  .hero-content { display: block; padding-top: 1.4rem; }
+  .hero-actions { margin-top: 1.2rem; }
+}

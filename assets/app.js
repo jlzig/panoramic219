@@ -168,19 +168,9 @@
       dotsEl.appendChild(d);
     });
 
-    function layout(slide, p) {
-      const img = slide.querySelector("img");
-      const H = heroEl.clientHeight, W = heroEl.clientWidth;
-      const w = H * (p.w / p.h);
-      if (w <= W * 1.02) {
-        img.style.cssText = "width:100%;height:100%;object-fit:cover";
-        img.style.setProperty("--pan", "0px");
-      } else {
-        img.style.cssText = `height:100%;width:${w}px`;
-        const pan = W - w * 1.04;
-        img.style.setProperty("--pan", pan + "px");
-        img.style.setProperty("--dur", Math.max(14, Math.abs(pan) / 22) + "s");
-      }
+    function layout(slide) {
+      // La imagen manda: entera, sin recortes ni movimiento (bandas negras si la pantalla no es 21:9)
+      slide.querySelector("img").style.cssText = "width:100%;height:100%;object-fit:contain";
     }
 
     function show(k, user) {
@@ -188,7 +178,7 @@
       i = (k + picks.length) % picks.length;
       const p = picks[i];
       slides.forEach((s, n) => {
-        if (n === i) layout(s, p);
+        if (n === i) layout(s);
         s.classList.toggle("on", n === i);
       });
       $$("button", dotsEl).forEach((d, n) => {
@@ -198,9 +188,8 @@
       });
       cap.innerHTML = `<strong>${esc(p.titulo)}</strong>${esc(p.lugar || "")}<em>Abrir ↗</em>`;
       const pub = p.publicada ? fmtDate(p.publicada) : "";
-      eyebrow.innerHTML = i === 0
-        ? `<span class="badge-new">Nueva</span> Última publicación${pub ? " · " + pub : ""}`
-        : `Publicada${pub ? " el " + pub : ""}`;
+      eyebrow.innerHTML = (i === 0 ? `<span class="badge-new">Nueva</span> ` : "")
+        + `<strong>${esc(p.titulo)}</strong>${pub ? " · publicada el " + pub : ""}`;
       heroEl.classList.toggle("latest", i === 0);
       const next = picks[(i + 1) % picks.length];
       new Image().src = src(next, "md");
@@ -212,7 +201,8 @@
       visible = e.isIntersecting;
       if (visible) show(i); else clearTimeout(timer);
     }, { threshold: 0.15 }).observe(heroEl);
-    addEventListener("resize", () => { const s = $$(".hero-slide", wrap)[i]; if (s) layout(s, picks[i]); });
+    
+    wrap.addEventListener("click", () => { stats.event("portada_abrir", { id: picks[i].id }); viewer.open(picks[i].id, PHOTOS, null); });
     cap.addEventListener("click", () => { stats.event("portada_abrir", { id: picks[i].id }); viewer.open(picks[i].id, PHOTOS, null); });
     $("#heroStory").addEventListener("click", () => viewer.play(PHOTOS.slice(0, 10), "Lo último", picks[i].id));
     if (picks.length) show(0);
@@ -361,10 +351,13 @@
           html: `<div class="pin"><img src="${src(p, "sm")}" alt=""></div>${ps.length > 1 ? `<span class="pin-count">${ps.length}</span>` : ""}`,
           iconSize: [46, 46], iconAnchor: [23, 23], popupAnchor: [0, -24],
         });
-        const html = `<div class="pop"><div class="list">${ps.map((q) =>
-          `<div><img data-open="${q.id}" src="${src(q, "sm")}" alt="${esc(q.alt)}"><strong>${esc(q.titulo)}</strong><span>${esc(q.lugar || "")}${q.fecha ? " · " + q.fecha.slice(0, 4) : ""}</span></div>`).join("")}</div></div>`;
-        const mk = L.marker(p.gps, { icon, title: p.titulo, keyboard: true }).bindPopup(html, { maxWidth: 280 }).addTo(layer);
-        mk.on("popupopen", () => stats.event("mapa_marcador", { id: p.id }));
+        const mk = L.marker(p.gps, { icon, title: ps.length > 1 ? `${p.titulo} y ${ps.length - 1} más` : p.titulo, keyboard: true }).addTo(layer);
+        // Al tocar un punto se abre directamente la foto (si hay varias en el mismo sitio, se pasan con las flechas)
+        mk.on("click", () => {
+          stats.event("mapa_abrir_foto", { id: p.id });
+          const others = geoList().filter((q) => !ps.includes(q));
+          viewer.open(p.id, [...ps, ...others], null);
+        });
         ps.forEach((q) => markers.set(q.id, mk));
       });
       if (bounds.length) m.fitBounds(bounds, { padding: [50, 50], maxZoom: 11 });
@@ -396,7 +389,7 @@
         if (!markers.has(id)) { pending = PHOTOS; draw(PHOTOS); }
         m.flyTo(p.gps, 12, { duration: 1.6 });
         const mk = markers.get(id);
-        if (mk) m.once("moveend", () => mk.openPopup());
+        if (mk) m.once("moveend", () => { const el = mk.getElement(); if (el) { el.classList.add("pulse"); setTimeout(() => el.classList.remove("pulse"), 2600); } });
       };
       if (m) go(); else { obs.disconnect(); init().then(go); }
     }
@@ -462,43 +455,6 @@
     addEventListener("pointerup", () => { if (down && down.moved) el.addEventListener("click", (ev) => ev.stopPropagation(), { capture: true, once: true }); down = null; });
   })();
 
-  /* ==========================================================
-     PANORÁMICA CON EL SCROLL
-     ========================================================== */
-  (() => {
-    const sec = $("#scrollpano"), im = $("#spImg"), bar = $("#spBar");
-    const pool = PHOTOS.slice(1, 16);
-    const p = pool[Math.floor(Math.random() * pool.length)] || PHOTOS[0];
-    if (!p) { sec.remove(); return; }
-    im.src = src(p, "lg");
-    im.alt = p.alt;
-    $("#spTitle").textContent = p.titulo;
-    $("#spPlace").textContent = [p.lugar, p.fecha ? p.fecha.slice(0, 4) : null].filter(Boolean).join(" · ");
-    $("#spOpen").addEventListener("click", () => { stats.event("scroll_panoramica", { id: p.id }); viewer.open(p.id, PHOTOS, null); });
-    let w = 0, H = 0, W = 0, ticking = false;
-    function measure() {
-      H = innerHeight; W = innerWidth;
-      w = H * (p.w / p.h);
-      im.style.width = w + "px";
-      im.style.height = H + "px";
-      sec.style.height = w > W * 1.05 ? `${Math.min(420, 100 + (w - W) / W * 90)}vh` : "100vh";
-      update();
-    }
-    function update() {
-      ticking = false;
-      const r = sec.getBoundingClientRect();
-      const total = sec.offsetHeight - H;
-      const k = total > 0 ? clamp(-r.top / total, 0, 1) : 0;
-      const dist = Math.max(0, w - W);
-      im.style.transform = `translate3d(${-dist * k}px,0,0)`;
-      bar.style.width = k * 100 + "%";
-      sec.classList.toggle("done", k > 0.92);
-    }
-    addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-    addEventListener("resize", measure);
-    measure();
-  })();
-
   /* ---------------- Avísame (email + RSS) ---------------- */
   (() => {
     const cfg = (window.PANORAMIC_CONFIG || {}).notify || {};
@@ -538,22 +494,6 @@
     viewer.open(q.id, PHOTOS, null);
   });
 
-  /* ---------------- Tarjetas: la foto se desplaza con el ratón ---------------- */
-  if (FINE && !REDUCED) {
-    document.addEventListener("pointermove", (e) => {
-      const c = e.target.closest && e.target.closest(".card, .route-play");
-      if (!c) return;
-      const r = c.getBoundingClientRect();
-      const kx = (e.clientX - r.left) / r.width - 0.5, ky = (e.clientY - r.top) / r.height - 0.5;
-      c.style.setProperty("--px", `${-kx * 5}%`);
-      c.style.setProperty("--py", `${-ky * 4}%`);
-    });
-    document.addEventListener("pointerout", (e) => {
-      const c = e.target.closest && e.target.closest(".card, .route-play");
-      if (c && !c.contains(e.relatedTarget)) { c.style.setProperty("--px", "0%"); c.style.setProperty("--py", "0%"); }
-    });
-  }
-
   /* ==========================================================
      VISOR
      ========================================================== */
@@ -567,11 +507,9 @@
 
     const vw = () => stage.clientWidth, vh = () => stage.clientHeight;
     const contain = () => Math.min(vw() / photo.w, vh() / photo.h);
-    const fill = () => {
-      const c = contain(), f = vh() / photo.h;
-      return f > c * 1.15 ? f : c * 1.8;
-    };
-    const maxScale = () => Math.max(fill() * 2.2, 1.4);
+    // Zoom máximo: la foto a todo el alto de la pantalla, nunca más
+    const fill = () => Math.max(contain(), vh() / photo.h);
+    const maxScale = fill;
     const atBase = () => Math.abs(s - contain()) < 1e-3;
 
     function clampXY() {
@@ -760,31 +698,21 @@
     /* ---- recorrido automático ---- */
     let story = false, storyTimer = null, storyName = "";
     const segs = $("#vSegs");
+    // Historia: cada foto se ve entera y quieta unos segundos; luego pasa a la siguiente
     function startTour() {
       stopTour();
-      const ns = fill();
-      s = ns; x = 0; clampXY(); apply(true);
-      const sw = photo.w * s, dist = sw - vw();
-      if (!story) $("#vTour").classList.add("on");
-      if (!story) stats.event("recorrer", { id: photo.id });
+      if (!story) return;
+      setBase(true);
       V.classList.add("idle");
-      // en modo historia, cada foto dura entre 7 y 14 s; si no, velocidad constante
-      const dur = story ? clamp(dist / 60 * 1000, 7000, 14000) : Math.max(dist, 1) / 55 * 1000;
+      const dur = 6500;
       let t0 = null;
       const step = (t) => {
-        if (t0 === null) t0 = t + 700;
+        if (t0 === null) t0 = t;
         const k = clamp((t - t0) / dur, 0, 1);
-        const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
-        if (dist > 4) { x = -dist * e; apply(false); }
         progress.style.width = k * 100 + "%";
         setSeg(k);
         if (k < 1) tourRaf = requestAnimationFrame(step);
-        else {
-          tourRaf = null;
-          $("#vTour").classList.remove("on");
-          setTimeout(() => (progress.style.width = "0"), 800);
-          if (story) storyTimer = setTimeout(storyNext, 900);
-        }
+        else { tourRaf = null; progress.style.width = "0"; storyTimer = setTimeout(storyNext, 400); }
       };
       tourRaf = requestAnimationFrame(step);
     }
@@ -997,7 +925,7 @@
       const portrait = innerHeight > innerWidth;
       if (!portrait || sessionStorage.getItem("p219hint")) return;
       sessionStorage.setItem("p219hint", "1");
-      hint.innerHTML = `<svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 9c0-2 1-4 3-5M21 15c0 2-1 4-3 5"/></svg>Gira el móvil o pulsa <b>↔</b> para recorrer la panorámica`;
+      hint.innerHTML = `<svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 9c0-2 1-4 3-5M21 15c0 2-1 4-3 5"/></svg>Gira el móvil para ver la panorámica más grande`;
       hint.hidden = false;
       setTimeout(() => (hint.hidden = true), 3300);
     }
@@ -1015,7 +943,6 @@
     $("#vShare").addEventListener("click", share);
     $("#vFull").addEventListener("click", toggleFull);
     $("#vZoom").addEventListener("click", () => toggleZoom());
-    $("#vTour").addEventListener("click", () => { pauseStory(); tourRaf ? stopTour() : startTour(); });
     $("#vPlay").addEventListener("click", () => (story ? (interrupt(), V.classList.remove("idle")) : (stats.event("historia", { recorrido: "visor", fotos: list.length }), playStory())));
     V.addEventListener("mousemove", () => FINE && wake());
 
@@ -1030,7 +957,7 @@
       else if (k === "i" || k === "I") togglePanel();
       else if (k === "f" || k === "F") toggleFull();
       else if (k === "z" || k === "Z") toggleZoom();
-      else if (k === " ") { e.preventDefault(); pauseStory(); tourRaf ? stopTour() : startTour(); }
+      else if (k === " ") { e.preventDefault(); $("#vPlay").click(); }
       else if (k === "+" || k === "=") zoomAt(s * 1.3, vw() / 2, vh() / 2, true);
       else if (k === "-") zoomAt(s / 1.3, vw() / 2, vh() / 2, true);
       else return;
