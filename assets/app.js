@@ -479,10 +479,25 @@
       $("#avisame .notify-inner").insertAdjacentHTML("beforeend", '<a class="btn btn-primary" href="feed.xml">Suscribirme por RSS</a>');
       return;
     }
+    // El email se envía a follow.it en segundo plano: el visitante no sale de la web
     form.action = cfg.formAction;
+    if (cfg.newTab) {
+      form.target = "_blank";
+      form.addEventListener("submit", () => stats.event("suscripcion_email"));
+      return;
+    }
+    const frame = document.createElement("iframe");
+    frame.name = "p219sub";
+    frame.title = "Suscripción";
+    frame.hidden = true;
+    document.body.appendChild(frame);
+    form.target = "p219sub";
     form.addEventListener("submit", () => {
       stats.event("suscripcion_email");
-      setTimeout(() => { form.reset(); form.insertAdjacentHTML("afterend", '<p class="notify-ok">¡Gracias! Revisa tu correo para confirmar la suscripción.</p>'); }, 300);
+      setTimeout(() => {
+        form.hidden = true;
+        form.insertAdjacentHTML("afterend", '<p class="notify-ok">¡Listo! Te hemos enviado un email: pulsa el enlace para confirmar y recibirás cada nueva panorámica.</p>');
+      }, 400);
     });
   })();
   $("#rssLink").addEventListener("click", () => stats.event("rss"));
