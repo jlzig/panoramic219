@@ -1,7 +1,7 @@
 window.PANORAMIC_DATA = {
  "site": "Panoramic 21:9",
  "autor": "José Luis Díaz Carrero",
- "actualizado": "2026-12-17 08:41",
+ "actualizado": "2026-12-19 15:21",
  "hdBase": "hd/",
  "fotos": [
   {
@@ -786,11 +786,14 @@ window.PANORAMIC_DATA = {
    "titulo": "Playa de San Lorenzo, Gijón",
    "descripcion": null,
    "lugar": "Gijón, Asturias",
-   "ciudad": null,
+   "ciudad": "Gijón",
    "region": "Asturias",
-   "pais": null,
+   "pais": "España",
    "fecha": "2010-11-13",
-   "gps": null,
+   "gps": [
+    43.541082,
+    -5.643431
+   ],
    "etiquetas": [
     "gijon",
     "playa",
@@ -1016,11 +1019,14 @@ window.PANORAMIC_DATA = {
    "titulo": "Elciego y el Marqués de Riscal",
    "descripcion": null,
    "lugar": "Elciego, Álava",
-   "ciudad": null,
+   "ciudad": "Elciego",
    "region": "País Vasco",
-   "pais": null,
+   "pais": "España",
    "fecha": "2025-02-15",
-   "gps": null,
+   "gps": [
+    42.514021,
+    -2.617463
+   ],
    "etiquetas": [],
    "exif": {
     "camara": "Canon EOS 6D",
@@ -1536,9 +1542,9 @@ window.PANORAMIC_DATA = {
    "titulo": "Picos de Europa desde San Vicente",
    "descripcion": null,
    "lugar": "San Vicente de la Barquera, Cantabria",
-   "ciudad": null,
+   "ciudad": "San Vicente de la Barquera",
    "region": "Cantabria",
-   "pais": null,
+   "pais": "España",
    "fecha": "2009-12-06",
    "gps": [
     43.382003,
