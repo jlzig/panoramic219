@@ -6,8 +6,48 @@
   <atom:link href="https://www.panoramic219.es/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Una nueva fotografía panorámica 21:9 cada semana, por José Luis Díaz Carrero.</description>
   <language>es-es</language>
-  <lastBuildDate>Sat, 21 Nov 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0100</lastBuildDate>
   <image><url>https://www.panoramic219.es/assets/icon-512.png</url><title>Panoramic 21:9</title><link>https://www.panoramic219.es/</link></image>
+  <item>
+    <title>Ría del Barquero</title>
+    <link>https://www.panoramic219.es/foto/riabarquero/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/riabarquero/</guid>
+    <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Galicia</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/riabarquero/"&gt;&lt;img src="https://www.panoramic219.es/ld/riabarquero.jpg" alt="Fotografía panorámica: Ría del Barquero, Mañón, provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ría del Barquero&lt;/strong&gt; · Mañón, provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/riabarquero/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/riabarquero.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/riabarquero.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Playa de Ris, Noja</title>
+    <link>https://www.panoramic219.es/foto/isal/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/isal/</guid>
+    <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Cantabria</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/isal/"&gt;&lt;img src="https://www.panoramic219.es/ld/isal.jpg" alt="Fotografía panorámica: Playa de Ris, Noja, Noja, Cantabria" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Playa de Ris, Noja&lt;/strong&gt; · Noja, Cantabria&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/isal/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/isal.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/isal.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fragas do Eume</title>
+    <link>https://www.panoramic219.es/foto/fragas-4/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/fragas-4/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Galicia</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/fragas-4/"&gt;&lt;img src="https://www.panoramic219.es/ld/fragas-4.jpg" alt="Fotografía panorámica: Fragas do Eume, A Capela, Provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fragas do Eume&lt;/strong&gt; · A Capela, Provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/fragas-4/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/fragas-4.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/fragas-4.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Abbadia, Hendaya</title>
+    <link>https://www.panoramic219.es/foto/abbadia/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/abbadia/</guid>
+    <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
+    <category>Francia</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/abbadia/"&gt;&lt;img src="https://www.panoramic219.es/ld/abbadia.jpg" alt="Fotografía panorámica: Abbadia, Hendaya, Moleres-Sopite, Hendaya, Pirineos Atlánticos" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abbadia, Hendaya&lt;/strong&gt; · Moleres-Sopite, Hendaya, Pirineos Atlánticos&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/abbadia/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/abbadia.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/abbadia.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Gaviota en Almuñécar</title>
     <link>https://www.panoramic219.es/foto/gaviota/</link>
@@ -17,6 +57,26 @@
     <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/gaviota/"&gt;&lt;img src="https://www.panoramic219.es/ld/gaviota.jpg" alt="Fotografía panorámica: Gaviota en Almuñécar, Almuñécar, provincia de Granada" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Gaviota en Almuñécar&lt;/strong&gt; · Almuñécar, provincia de Granada&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/gaviota/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
     <enclosure url="https://www.panoramic219.es/ld/gaviota.jpg" type="image/jpeg" length="0"/>
     <media:content url="https://www.panoramic219.es/ld/gaviota.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Playa de San Vicente de la Barquera</title>
+    <link>https://www.panoramic219.es/foto/sanvicentedelabarquera/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/sanvicentedelabarquera/</guid>
+    <pubDate>Sat, 07 Nov 2026 08:00:00 +0100</pubDate>
+    <category>Cantabria</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanvicentedelabarquera/"&gt;&lt;img src="https://www.panoramic219.es/ld/SanVicentedelaBarquera.jpg" alt="Fotografía panorámica: Playa de San Vicente de la Barquera, San Vicente de la Barquera, Cantabria" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Playa de San Vicente de la Barquera&lt;/strong&gt; · San Vicente de la Barquera, Cantabria&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanvicentedelabarquera/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/SanVicentedelaBarquera.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/SanVicentedelaBarquera.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Plaza del Castillo invernal</title>
+    <link>https://www.panoramic219.es/foto/pzacastillo-2/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/pzacastillo-2/</guid>
+    <pubDate>Sat, 24 Oct 2026 08:00:00 +0100</pubDate>
+    <category>Navarra</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/pzacastillo-2/"&gt;&lt;img src="https://www.panoramic219.es/ld/PzaCastillo-2.jpg" alt="Fotografía panorámica: Plaza del Castillo invernal, Casco Antiguo, Pamplona, Navarra" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Plaza del Castillo invernal&lt;/strong&gt; · Casco Antiguo, Pamplona, Navarra&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/pzacastillo-2/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/PzaCastillo-2.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/PzaCastillo-2.jpg" medium="image" type="image/jpeg"/>
   </item>
   <item>
     <title>Valle de Baztan</title>
@@ -29,6 +89,26 @@
     <media:content url="https://www.panoramic219.es/ld/20250417_IMG_2070-HDR.jpg" medium="image" type="image/jpeg"/>
   </item>
   <item>
+    <title>Estaca de Bares</title>
+    <link>https://www.panoramic219.es/foto/semaforo2/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/semaforo2/</guid>
+    <pubDate>Sat, 03 Oct 2026 08:00:00 +0100</pubDate>
+    <category>Galicia</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/semaforo2/"&gt;&lt;img src="https://www.panoramic219.es/ld/semaforo2.jpg" alt="Fotografía panorámica: Estaca de Bares, Mañón, provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Estaca de Bares&lt;/strong&gt; · Mañón, provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/semaforo2/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/semaforo2.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/semaforo2.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>El banco de Loiba</title>
+    <link>https://www.panoramic219.es/foto/banco/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/banco/</guid>
+    <pubDate>Sat, 26 Sep 2026 08:00:00 +0100</pubDate>
+    <category>Galicia</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/banco/"&gt;&lt;img src="https://www.panoramic219.es/ld/banco.jpg" alt="Fotografía panorámica: El banco de Loiba, Ortigueira, Provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;El banco de Loiba&lt;/strong&gt; · Ortigueira, Provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/banco/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/banco.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/banco.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
     <title>El Ebro en Móra</title>
     <link>https://www.panoramic219.es/foto/mora-de-ebro/</link>
     <guid isPermaLink="true">https://www.panoramic219.es/foto/mora-de-ebro/</guid>
@@ -39,6 +119,26 @@
     <media:content url="https://www.panoramic219.es/ld/Mora_de_ebro.jpg" medium="image" type="image/jpeg"/>
   </item>
   <item>
+    <title>Tower Bridge</title>
+    <link>https://www.panoramic219.es/foto/towerbridge/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/towerbridge/</guid>
+    <pubDate>Sat, 12 Sep 2026 08:00:00 +0100</pubDate>
+    <category>Reino Unido</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/towerbridge/"&gt;&lt;img src="https://www.panoramic219.es/ld/towerbridge.jpg" alt="Fotografía panorámica: Tower Bridge, Londres, Inglaterra" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Tower Bridge&lt;/strong&gt; · Londres, Inglaterra&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/towerbridge/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/towerbridge.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/towerbridge.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Ría de San Vicente de la Barquera</title>
+    <link>https://www.panoramic219.es/foto/sanvicentedelabarquera-2/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/sanvicentedelabarquera-2/</guid>
+    <pubDate>Sat, 29 Aug 2026 08:00:00 +0100</pubDate>
+    <category>Cantabria</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanvicentedelabarquera-2/"&gt;&lt;img src="https://www.panoramic219.es/ld/SanVicentedelaBarquera-2.jpg" alt="Fotografía panorámica: Ría de San Vicente de la Barquera, San Vicente de la Barquera, Cantabria" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ría de San Vicente de la Barquera&lt;/strong&gt; · San Vicente de la Barquera, Cantabria&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanvicentedelabarquera-2/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/SanVicentedelaBarquera-2.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/SanVicentedelaBarquera-2.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
     <title>Sant Joan, Móra d'Ebre</title>
     <link>https://www.panoramic219.es/foto/mora-de-ebro-sant-joan/</link>
     <guid isPermaLink="true">https://www.panoramic219.es/foto/mora-de-ebro-sant-joan/</guid>
@@ -47,6 +147,16 @@
     <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/mora-de-ebro-sant-joan/"&gt;&lt;img src="https://www.panoramic219.es/ld/Mora_de_ebro_sant_joan.jpg" alt="Fotografía panorámica: Sant Joan, Móra d&amp;#x27;Ebre, Móra d&amp;#x27;Ebre, provincia de Tarragona" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sant Joan, Móra d&amp;#x27;Ebre&lt;/strong&gt; · Móra d&amp;#x27;Ebre, provincia de Tarragona&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/mora-de-ebro-sant-joan/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
     <enclosure url="https://www.panoramic219.es/ld/Mora_de_ebro_sant_joan.jpg" type="image/jpeg" length="0"/>
     <media:content url="https://www.panoramic219.es/ld/Mora_de_ebro_sant_joan.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Plaza del Castillo nevada</title>
+    <link>https://www.panoramic219.es/foto/pzacastillo/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/pzacastillo/</guid>
+    <pubDate>Sat, 15 Aug 2026 08:00:00 +0100</pubDate>
+    <category>Navarra</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/pzacastillo/"&gt;&lt;img src="https://www.panoramic219.es/ld/PzaCastillo.jpg" alt="Fotografía panorámica: Plaza del Castillo nevada, Casco Antiguo, Pamplona, Navarra" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Plaza del Castillo nevada&lt;/strong&gt; · Casco Antiguo, Pamplona, Navarra&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/pzacastillo/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/PzaCastillo.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/PzaCastillo.jpg" medium="image" type="image/jpeg"/>
   </item>
   <item>
     <title>Laguna de la Tancada</title>
@@ -69,144 +179,34 @@
     <media:content url="https://www.panoramic219.es/ld/20251207__MG_3531.jpg" medium="image" type="image/jpeg"/>
   </item>
   <item>
-    <title>Desembocadura del Urumea</title>
-    <link>https://www.panoramic219.es/foto/donostia-urumea/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/donostia-urumea/</guid>
-    <pubDate>Sat, 13 Jun 2026 08:00:00 +0100</pubDate>
-    <category>País Vasco</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/donostia-urumea/"&gt;&lt;img src="https://www.panoramic219.es/ld/20251207__MG_3477.jpg" alt="Fotografía panorámica: Desembocadura del Urumea, Centro, Donostia, Guipúzcoa" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Desembocadura del Urumea&lt;/strong&gt; · Centro, Donostia, Guipúzcoa&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/donostia-urumea/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/20251207__MG_3477.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/20251207__MG_3477.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Elciego y el Marqués de Riscal</title>
-    <link>https://www.panoramic219.es/foto/elciego/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/elciego/</guid>
-    <pubDate>Thu, 07 May 2026 08:00:00 +0100</pubDate>
-    <category>País Vasco</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/elciego/"&gt;&lt;img src="https://www.panoramic219.es/ld/20250215__MG_1948.jpg" alt="Fotografía panorámica: Elciego y el Marqués de Riscal, Elciego, Álava" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Elciego y el Marqués de Riscal&lt;/strong&gt; · Elciego, Álava&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/elciego/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/20250215__MG_1948.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/20250215__MG_1948.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Bajamar San Sebastian</title>
-    <link>https://www.panoramic219.es/foto/donostia-bajamar/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/donostia-bajamar/</guid>
-    <pubDate>Sat, 24 Jan 2026 08:00:00 +0100</pubDate>
-    <category>País Vasco</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/donostia-bajamar/"&gt;&lt;img src="https://www.panoramic219.es/ld/20251207__MG_3470-Pano.jpg" alt="Fotografía panorámica: Bajamar San Sebastian, Donostia, Guipúzcoa" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Bajamar San Sebastian&lt;/strong&gt; · Donostia, Guipúzcoa&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/donostia-bajamar/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/20251207__MG_3470-Pano.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/20251207__MG_3470-Pano.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Fuegos de San Fermín</title>
-    <link>https://www.panoramic219.es/foto/fuegos-san-fermin/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/fuegos-san-fermin/</guid>
-    <pubDate>Sat, 17 Jan 2026 08:00:00 +0100</pubDate>
-    <category>Navarra</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/fuegos-san-fermin/"&gt;&lt;img src="https://www.panoramic219.es/ld/20250713__MG_2209.jpg" alt="Fotografía panorámica: Fuegos de San Fermín, Ciudadela, Pamplona, Navarra" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fuegos de San Fermín&lt;/strong&gt; · Ciudadela, Pamplona, Navarra&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/fuegos-san-fermin/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/20250713__MG_2209.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/20250713__MG_2209.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Gros y el monte Ulía</title>
-    <link>https://www.panoramic219.es/foto/donostia-ulia/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/donostia-ulia/</guid>
-    <pubDate>Sun, 04 Jan 2026 08:00:00 +0100</pubDate>
-    <category>País Vasco</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/donostia-ulia/"&gt;&lt;img src="https://www.panoramic219.es/ld/20251207__MG_3519-Pano.jpg" alt="Fotografía panorámica: Gros y el monte Ulía, Donostia, Guipúzcoa" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Gros y el monte Ulía&lt;/strong&gt; · Donostia, Guipúzcoa&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/donostia-ulia/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/20251207__MG_3519-Pano.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/20251207__MG_3519-Pano.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Playa de San Lorenzo, Gijón</title>
-    <link>https://www.panoramic219.es/foto/sanlorenzo/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/sanlorenzo/</guid>
-    <pubDate>Fri, 10 Oct 2025 08:00:00 +0100</pubDate>
-    <category>Asturias</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanlorenzo/"&gt;&lt;img src="https://www.panoramic219.es/ld/sanlorenzo.jpg" alt="Fotografía panorámica: Playa de San Lorenzo, Gijón, Gijón, Asturias" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Playa de San Lorenzo, Gijón&lt;/strong&gt; · Gijón, Asturias&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanlorenzo/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/sanlorenzo.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/sanlorenzo.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Playa de San Vicente de la Barquera</title>
-    <link>https://www.panoramic219.es/foto/sanvicentedelabarquera/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/sanvicentedelabarquera/</guid>
-    <pubDate>Fri, 10 Oct 2025 08:00:00 +0100</pubDate>
-    <category>Cantabria</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanvicentedelabarquera/"&gt;&lt;img src="https://www.panoramic219.es/ld/SanVicentedelaBarquera.jpg" alt="Fotografía panorámica: Playa de San Vicente de la Barquera, San Vicente de la Barquera, Cantabria" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Playa de San Vicente de la Barquera&lt;/strong&gt; · San Vicente de la Barquera, Cantabria&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/sanvicentedelabarquera/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/SanVicentedelaBarquera.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/SanVicentedelaBarquera.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Abbadia, Hendaya</title>
-    <link>https://www.panoramic219.es/foto/abbadia/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/abbadia/</guid>
-    <pubDate>Thu, 09 Oct 2025 08:00:00 +0100</pubDate>
-    <category>Francia</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/abbadia/"&gt;&lt;img src="https://www.panoramic219.es/ld/abbadia.jpg" alt="Fotografía panorámica: Abbadia, Hendaya, Moleres-Sopite, Hendaya, Pirineos Atlánticos" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abbadia, Hendaya&lt;/strong&gt; · Moleres-Sopite, Hendaya, Pirineos Atlánticos&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/abbadia/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/abbadia.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/abbadia.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Os Aguillóns, Cabo Ortegal</title>
-    <link>https://www.panoramic219.es/foto/aguillons/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/aguillons/</guid>
-    <pubDate>Thu, 09 Oct 2025 08:00:00 +0100</pubDate>
+    <title>Cabo Ortegal</title>
+    <link>https://www.panoramic219.es/foto/ortegal/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/ortegal/</guid>
+    <pubDate>Thu, 06 Aug 2026 08:00:00 +0100</pubDate>
     <category>Galicia</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/aguillons/"&gt;&lt;img src="https://www.panoramic219.es/ld/aguillons.jpg" alt="Fotografía panorámica: Os Aguillóns, Cabo Ortegal, Cariño, Provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Os Aguillóns, Cabo Ortegal&lt;/strong&gt; · Cariño, Provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/aguillons/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/aguillons.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/aguillons.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Nieve en el Arga</title>
-    <link>https://www.panoramic219.es/foto/arga/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/arga/</guid>
-    <pubDate>Thu, 09 Oct 2025 08:00:00 +0100</pubDate>
-    <category>Navarra</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/arga/"&gt;&lt;img src="https://www.panoramic219.es/ld/Arga.jpg" alt="Fotografía panorámica: Nieve en el Arga, San Jorge, Pamplona, Navarra" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nieve en el Arga&lt;/strong&gt; · San Jorge, Pamplona, Navarra&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/arga/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/Arga.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/Arga.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>El banco de Loiba</title>
-    <link>https://www.panoramic219.es/foto/banco/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/banco/</guid>
-    <pubDate>Thu, 09 Oct 2025 08:00:00 +0100</pubDate>
-    <category>Galicia</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/banco/"&gt;&lt;img src="https://www.panoramic219.es/ld/banco.jpg" alt="Fotografía panorámica: El banco de Loiba, Ortigueira, Provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;El banco de Loiba&lt;/strong&gt; · Ortigueira, Provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/banco/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/banco.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/banco.jpg" medium="image" type="image/jpeg"/>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/ortegal/"&gt;&lt;img src="https://www.panoramic219.es/ld/Ortegal.jpg" alt="Fotografía panorámica: Cabo Ortegal, Cariño, provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cabo Ortegal&lt;/strong&gt; · Cariño, provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/ortegal/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/Ortegal.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/Ortegal.jpg" medium="image" type="image/jpeg"/>
   </item>
   <item>
     <title>Colmenar de Oreja</title>
-    <link>https://www.panoramic219.es/foto/colmenar-1/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/colmenar-1/</guid>
-    <pubDate>Thu, 09 Oct 2025 08:00:00 +0100</pubDate>
+    <link>https://www.panoramic219.es/foto/colmenar-6/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/colmenar-6/</guid>
+    <pubDate>Sat, 18 Jul 2026 08:00:00 +0100</pubDate>
     <category>Madrid</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-1/"&gt;&lt;img src="https://www.panoramic219.es/ld/colmenar-1.jpg" alt="Fotografía panorámica: Colmenar de Oreja, Colmenar de Oreja, Madrid" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Colmenar de Oreja&lt;/strong&gt; · Colmenar de Oreja, Madrid&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-1/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/colmenar-1.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/colmenar-1.jpg" medium="image" type="image/jpeg"/>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-6/"&gt;&lt;img src="https://www.panoramic219.es/ld/colmenar-6.jpg" alt="Fotografía panorámica: Colmenar de Oreja, Colmenar de Oreja, Madrid" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Colmenar de Oreja&lt;/strong&gt; · Colmenar de Oreja, Madrid&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-6/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/colmenar-6.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/colmenar-6.jpg" medium="image" type="image/jpeg"/>
   </item>
   <item>
-    <title>Plaza Mayor de Colmenar de Oreja</title>
-    <link>https://www.panoramic219.es/foto/colmenar-2/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/colmenar-2/</guid>
-    <pubDate>Thu, 09 Oct 2025 08:00:00 +0100</pubDate>
-    <category>Madrid</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-2/"&gt;&lt;img src="https://www.panoramic219.es/ld/colmenar-2.jpg" alt="Fotografía panorámica: Plaza Mayor de Colmenar de Oreja, Colmenar de Oreja, Madrid" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Plaza Mayor de Colmenar de Oreja&lt;/strong&gt; · Colmenar de Oreja, Madrid&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-2/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/colmenar-2.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/colmenar-2.jpg" medium="image" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Santa María la Mayor, Colmenar de Oreja</title>
-    <link>https://www.panoramic219.es/foto/colmenar-3/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/colmenar-3/</guid>
-    <pubDate>Thu, 09 Oct 2025 08:00:00 +0100</pubDate>
-    <category>Madrid</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-3/"&gt;&lt;img src="https://www.panoramic219.es/ld/colmenar-3.jpg" alt="Fotografía panorámica: Santa María la Mayor, Colmenar de Oreja, Colmenar de Oreja, Madrid" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Santa María la Mayor, Colmenar de Oreja&lt;/strong&gt; · Colmenar de Oreja, Madrid&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-3/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/colmenar-3.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/colmenar-3.jpg" medium="image" type="image/jpeg"/>
+    <title>Puerto de Bares</title>
+    <link>https://www.panoramic219.es/foto/puertodebares1/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/puertodebares1/</guid>
+    <pubDate>Sat, 04 Jul 2026 08:00:00 +0100</pubDate>
+    <category>Galicia</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/puertodebares1/"&gt;&lt;img src="https://www.panoramic219.es/ld/puertodebares1.jpg" alt="Fotografía panorámica: Puerto de Bares, Mañón, provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Puerto de Bares&lt;/strong&gt; · Mañón, provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/puertodebares1/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/puertodebares1.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/puertodebares1.jpg" medium="image" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
