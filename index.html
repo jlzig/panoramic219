@@ -31,6 +31,7 @@
   </a>
   <nav class="mainnav" aria-label="Secciones">
     <a href="#galeria" data-nav="galeria">Galería</a>
+    <a href="#verticales" data-nav="verticales" hidden id="navVerts">Verticales</a>
     <a href="#mapa" data-nav="mapa">Mapa</a>
     <a href="#sobre" data-nav="sobre">Sobre</a>
     <a href="apps/">Apps</a>
@@ -67,6 +68,21 @@
       <p class="muted">Cada recorrido se reproduce solo, panorámica a panorámica.</p>
     </div>
     <div class="routes-track" id="routes"></div>
+  </section>
+
+  <section class="verts" id="verticales" aria-labelledby="verticalesTitle" hidden>
+    <div class="section-head">
+      <div>
+        <a class="verts-back" href="#galeria" id="vertsBack">← Volver a la web</a>
+        <p class="eyebrow">Anexo · <span class="ratio-tag">9:21</span></p>
+        <h2 id="verticalesTitle">Verticales</h2>
+      </div>
+      <div class="verts-side">
+        <p class="muted">El mismo formato, de pie: la panorámica hacia arriba.</p>
+        <button class="btn btn-ghost" id="vertsStory" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver como historia</button>
+      </div>
+    </div>
+    <div class="verts-track" id="vertsTrack"></div>
   </section>
 
   <section class="gallery-section" id="galeria" aria-labelledby="galeriaTitle">
@@ -130,6 +146,7 @@
 </main>
 
 <footer class="footer">
+  <p class="foot-annex" id="footVerts" hidden><a href="#verticales">Anexo: panorámicas verticales 9:21</a></p>
   <p>© <span id="year"></span> José Luis Díaz Carrero · <span id="updated"></span></p>
   <p><a href="#avisame">Avísame de fotos nuevas</a> · <a href="apps/">Fondo de pantalla</a> · <a href="feed.xml">RSS</a> · <a href="#inicio">Volver arriba ↑</a></p>
 </footer>

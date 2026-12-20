@@ -8,7 +8,13 @@
   const DATA = window.PANORAMIC_DATA || { fotos: [] };
   const PHOTOS = DATA.fotos;
   const HD_BASE = DATA.hdBase || "hd/";
-  const byId = new Map(PHOTOS.map((p) => [p.id, p]));
+  // Verticales 9:21: categoría especial, fuera de portada, galería, recorridos y mapa
+  const VERTS = DATA.verticales || [];
+  const byId = new Map([...PHOTOS, ...VERTS].map((p) => [p.id, p]));
+  const isVert = (p) => !!p && p.h > p.w;
+  // Ancho real de la WebP "md" (1920 px en el lado largo)
+  const mdW = (p) => Math.min(p.w, 1920 * p.w / Math.max(p.w, p.h));
+  const cardFor = (id) => document.querySelector(`.card[data-id="${CSS.escape(id)}"], .vcard[data-id="${CSS.escape(id)}"]`);
   const VISITAS_MIN = 25; // por debajo de esto no se muestra el contador
   const fmtN = (n) => n.toLocaleString("es-ES");
   const $ = (s, el = document) => el.querySelector(s);
@@ -140,7 +146,7 @@
       if (e.isIntersecting) $$(".mainnav a").forEach((a) => a.classList.toggle("active", a.dataset.nav === e.target.id));
     });
   }, { rootMargin: "-45% 0px -50% 0px" });
-  ["galeria", "mapa", "sobre"].forEach((id) => navObs.observe(document.getElementById(id)));
+  ["galeria", "mapa", "sobre"].concat(VERTS.length ? ["verticales"] : []).forEach((id) => navObs.observe(document.getElementById(id)));
 
   /* ==========================================================
      HERO
@@ -224,6 +230,7 @@
     function renderChips() {
       const parts = [`<button type="button" class="chip ${!state.zona ? "on" : ""}" data-zona="">Todas<small>${PHOTOS.length}</small></button>`];
       zonasOrden.forEach(([z, n]) => parts.push(`<button type="button" class="chip ${state.zona === z ? "on" : ""}" data-zona="${esc(z)}">${esc(z)}<small>${n}</small></button>`));
+      if (VERTS.length) parts.push(`<button type="button" class="chip chip-vert" data-goto="verticales" title="Abrir el anexo de panorámicas verticales"><i aria-hidden="true"></i>Anexo verticales<small>${VERTS.length}</small></button>`);
       if (state.tag) parts.push(`<button type="button" class="chip tag on" data-tag-clear="1" aria-label="Quitar filtro ${esc(state.tag)}">#${esc(state.tag)} ✕</button>`);
       chipsEl.innerHTML = parts.join("");
     }
@@ -231,6 +238,11 @@
     chipsEl.addEventListener("click", (e) => {
       const b = e.target.closest("button");
       if (!b) return;
+      if (b.dataset.goto) {
+        stats.event("ir_verticales");
+        location.hash = b.dataset.goto;
+        return;
+      }
       if (b.dataset.tagClear) state.tag = null;
       else state.zona = b.dataset.zona || null;
       if (state.zona) stats.event("filtro_zona", { zona: state.zona });
@@ -455,6 +467,57 @@
     addEventListener("pointerup", () => { if (down && down.moved) el.addEventListener("click", (ev) => ev.stopPropagation(), { capture: true, once: true }); down = null; });
   })();
 
+  /* ==========================================================
+     VERTICALES 9:21 (sección especial)
+     Tarjetas a la proporción exacta de cada foto: entera, nunca recortada.
+     ========================================================== */
+  (() => {
+    const sec = $("#verticales"), track = $("#vertsTrack");
+    if (!sec || !VERTS.length) return;
+    // Anexo: no se ve por defecto; solo con #verticales (menú, chip de la galería o pie)
+    ["#navVerts", "#footVerts"].forEach((s) => { const el = $(s); if (el) el.hidden = false; });
+    let annexOn = false;
+    function annex() {
+      const h = location.hash;
+      const on = h === "#verticales" || (annexOn && /^#foto=/.test(h) && isVert(byId.get(h.slice(6))));
+      if (on === annexOn) return;
+      annexOn = on;
+      sec.hidden = !on;
+      document.body.classList.toggle("annex", on);
+      if (on) { scrollTo(0, 0); stats.page("/verticales/", "Verticales"); }
+      else if (h.length > 1 && !h.startsWith("#foto=")) { const t = document.getElementById(h.slice(1)); if (t) t.scrollIntoView(); }
+    }
+    addEventListener("hashchange", annex);
+    addEventListener("popstate", annex);
+    annex();
+    track.innerHTML = VERTS.map((p, k) => `
+      <button type="button" class="vcard" data-id="${esc(p.id)}" style="aspect-ratio:${p.w} / ${p.h}"
+              aria-label="${esc(p.titulo)}${p.lugar ? ", " + esc(p.lugar) : ""}. Abrir en el visor">
+        <img src="${src(p, "sm")}" srcset="${src(p, "sm")} ${Math.round(Math.min(p.w, 960 * p.w / p.h))}w, ${src(p, "md")} ${Math.round(mdW(p))}w"
+             sizes="320px" alt="${esc(p.alt)}" loading="${k < 3 ? "eager" : "lazy"}" decoding="async" width="${p.w}" height="${p.h}">
+        <span class="vcard-meta"><strong>${esc(p.titulo)}</strong><span>${esc(p.lugar || p.region || "")}</span></span>
+      </button>`).join("");
+    $$("img", track).forEach((img) => {
+      if (img.complete) img.classList.add("loaded");
+      else img.addEventListener("load", () => img.classList.add("loaded"), { once: true });
+    });
+    track.addEventListener("click", (e) => {
+      const b = e.target.closest(".vcard");
+      if (b) viewer.open(b.dataset.id, VERTS, b);
+    });
+    $("#vertsStory").addEventListener("click", () => viewer.play(VERTS, "Verticales"));
+    // arrastrar con el ratón para desplazar la fila
+    let down = null;
+    track.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse") down = { x: e.clientX, sl: track.scrollLeft, moved: false }; });
+    addEventListener("pointermove", (e) => {
+      if (!down) return;
+      const dx = e.clientX - down.x;
+      if (Math.abs(dx) > 5) down.moved = true;
+      track.scrollLeft = down.sl - dx;
+    });
+    addEventListener("pointerup", () => { if (down && down.moved) track.addEventListener("click", (ev) => ev.stopPropagation(), { capture: true, once: true }); down = null; });
+  })();
+
   /* ---------------- Avísame (email + RSS) ---------------- */
   (() => {
     const cfg = (window.PANORAMIC_CONFIG || {}).notify || {};
@@ -523,7 +586,8 @@
     const vw = () => stage.clientWidth, vh = () => stage.clientHeight;
     const contain = () => Math.min(vw() / photo.w, vh() / photo.h);
     // Zoom máximo: la foto a todo el alto de la pantalla, nunca más
-    const fill = () => Math.max(contain(), vh() / photo.h);
+    // (en las verticales, la foto a todo el ancho)
+    const fill = () => Math.max(contain(), isVert(photo) ? vw() / photo.w : vh() / photo.h);
     const maxScale = fill;
     const atBase = () => Math.abs(s - contain()) < 1e-3;
 
@@ -537,7 +601,7 @@
       img.style.transform = `translate3d(${x}px, ${y}px, 0) scale(${s})`;
       stage.style.cursor = atBase() ? (list.length > 1 ? "grab" : "default") : "grab";
       $("#vZoom").classList.toggle("on", !atBase());
-      if (!hasLg && s * (window.devicePixelRatio || 1) > 1920 / photo.w * 1.05) upgradeLg();
+      if (!hasLg && s * (window.devicePixelRatio || 1) > mdW(photo) / photo.w * 1.05) upgradeLg();
     }
     function setBase(anim) { s = contain(); clampXY(); apply(anim); }
     function zoomAt(ns, cx, cy, anim) {
@@ -570,7 +634,7 @@
         if (token !== loadToken) return;
         img.src = im.src;
         loading.classList.remove("on");
-        if (window.devicePixelRatio * vw() > 2400) upgradeLg();
+        if (window.devicePixelRatio * Math.min(vw(), vh() * p.w / p.h) > mdW(p) * 1.25) upgradeLg();
       };
       im.src = src(p, "md");
       [list[idx + 1], list[idx - 1]].forEach((q) => { if (q) new Image().src = src(q, "md"); });
@@ -589,6 +653,7 @@
     }
 
     function buildStrip() {
+      V.classList.toggle("vlist", list.length > 0 && list.every(isVert));
       strip.innerHTML = list.map((p, k) =>
         `<button type="button" data-k="${k}" aria-label="${esc(p.titulo)}"><img src="${src(p, "sm")}" alt="" loading="lazy"></button>`).join("");
     }
@@ -608,10 +673,10 @@
     function open(id, fromList, card) {
       const p = byId.get(id);
       if (!p) return;
-      list = fromList && fromList.some((q) => q.id === id) ? fromList : PHOTOS;
+      list = fromList && fromList.some((q) => q.id === id) ? fromList : isVert(p) ? VERTS : PHOTOS;
       idx = list.findIndex((q) => q.id === id);
       photo = p;
-      fromCard = card || gallery.cardFor(id);
+      fromCard = card || cardFor(id);
       const wasOpen = isOpen;
       isOpen = true;
       lastFocus = document.activeElement;
@@ -651,7 +716,7 @@
       interrupt();
       hidePanel();
       if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-      const card = gallery.cardFor(photo.id);
+      const card = cardFor(photo.id);
       const r = card && card.getBoundingClientRect();
       const visible = r && r.bottom > 0 && r.top < innerHeight;
       V.classList.remove("open");
@@ -938,7 +1003,7 @@
     }
     function maybeHint() {
       const portrait = innerHeight > innerWidth;
-      if (!portrait || sessionStorage.getItem("p219hint")) return;
+      if (!portrait || isVert(photo) || sessionStorage.getItem("p219hint")) return;
       sessionStorage.setItem("p219hint", "1");
       hint.innerHTML = `<svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 9c0-2 1-4 3-5M21 15c0 2-1 4-3 5"/></svg>Gira el móvil para ver la panorámica más grande`;
       hint.hidden = false;
@@ -990,7 +1055,7 @@
   /* ---------------- Rutas (#foto=id) ---------------- */
   function route() {
     const m = location.hash.match(/^#foto=([\w-]+)/);
-    if (m && byId.has(m[1])) { if (!viewer.isOpen()) viewer.open(m[1], gallery.list(), null); }
+    if (m && byId.has(m[1])) { if (!viewer.isOpen()) viewer.open(m[1], isVert(byId.get(m[1])) ? VERTS : gallery.list(), null); }
     else if (viewer.isOpen()) viewer.close(true);
   }
   addEventListener("popstate", route);

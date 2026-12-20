@@ -6,18 +6,8 @@
   <atom:link href="https://www.panoramic219.es/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Una nueva fotografía panorámica 21:9 cada semana, por José Luis Díaz Carrero.</description>
   <language>es-es</language>
-  <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0100</lastBuildDate>
   <image><url>https://www.panoramic219.es/assets/icon-512.png</url><title>Panoramic 21:9</title><link>https://www.panoramic219.es/</link></image>
-  <item>
-    <title>Baztan</title>
-    <link>https://www.panoramic219.es/foto/001-3/</link>
-    <guid isPermaLink="true">https://www.panoramic219.es/foto/001-3/</guid>
-    <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
-    <category>Navarra</category>
-    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/001-3/"&gt;&lt;img src="https://www.panoramic219.es/ld/001-3.jpg" alt="Fotografía panorámica: Baztan, Baztan, Navarra" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Baztan&lt;/strong&gt; · Baztan, Navarra&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/001-3/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
-    <enclosure url="https://www.panoramic219.es/ld/001-3.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://www.panoramic219.es/ld/001-3.jpg" medium="image" type="image/jpeg"/>
-  </item>
   <item>
     <title>Ría del Barquero</title>
     <link>https://www.panoramic219.es/foto/riabarquero/</link>
@@ -207,6 +197,16 @@
     <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-6/"&gt;&lt;img src="https://www.panoramic219.es/ld/colmenar-6.jpg" alt="Fotografía panorámica: Colmenar de Oreja, Colmenar de Oreja, Madrid" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Colmenar de Oreja&lt;/strong&gt; · Colmenar de Oreja, Madrid&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/colmenar-6/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
     <enclosure url="https://www.panoramic219.es/ld/colmenar-6.jpg" type="image/jpeg" length="0"/>
     <media:content url="https://www.panoramic219.es/ld/colmenar-6.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Puerto de Bares</title>
+    <link>https://www.panoramic219.es/foto/puertodebares1/</link>
+    <guid isPermaLink="true">https://www.panoramic219.es/foto/puertodebares1/</guid>
+    <pubDate>Sat, 04 Jul 2026 08:00:00 +0100</pubDate>
+    <category>Galicia</category>
+    <description>&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/puertodebares1/"&gt;&lt;img src="https://www.panoramic219.es/ld/puertodebares1.jpg" alt="Fotografía panorámica: Puerto de Bares, Mañón, provincia de La Coruña" width="640" style="max-width:100%;height:auto"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Puerto de Bares&lt;/strong&gt; · Mañón, provincia de La Coruña&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.panoramic219.es/foto/puertodebares1/"&gt;Ver la panorámica completa&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://www.panoramic219.es/ld/puertodebares1.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://www.panoramic219.es/ld/puertodebares1.jpg" medium="image" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
