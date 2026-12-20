@@ -572,4 +572,6 @@ body.annex main > section:not(#verticales) { display: none !important; }
 /* tira de miniaturas del visor con verticales */
 .viewer.vlist .v-strip button { width: 30px; aspect-ratio: 9 / 21; }
 .viewer.vlist .v-strip img { object-fit: contain; background: #000; }
-@media (max-width: 600px) { #navVerts { display: none; } }
+/* móvil: que quepan los 5 enlaces y el dado */
+@media (max-width: 600px) { .mainnav { gap: 0; } .mainnav a { padding: .4rem .42rem; font-size: .78rem; } .topbar { gap: .5rem; } }
+@media (max-width: 360px) { .mainnav a { padding: .35rem .3rem; font-size: .72rem; } }
