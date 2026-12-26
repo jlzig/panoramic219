@@ -91,6 +91,7 @@ public class MainActivity extends Activity {
         li.topMargin = dp(20);
         imagen.setLayoutParams(li);
         imagen.setMinimumHeight(dp(140));
+        imagen.setMaxHeight(dp(380));
         col.addView(imagen);
 
         pie = texto("Cargando…", 15, Color.WHITE);
@@ -102,12 +103,37 @@ public class MainActivity extends Activity {
         col.addView(bPoner);
         col.addView(bOtra);
 
+        TextView secT = texto("Fotos", 13, Color.GRAY);
+        secT.setPadding(0, dp(26), 0, dp(4));
+        col.addView(secT);
+        final RadioGroup tipos = new RadioGroup(this);
+        String[][] ts = {{"verticales", "Verticales (llenan la pantalla del móvil)"}, {"horizontales", "Horizontales 21:9 (con bandas negras)"}};
+        for (int i = 0; i < ts.length; i++) {
+            RadioButton r = new RadioButton(this);
+            r.setId(200 + i);
+            r.setText(ts[i][1]);
+            r.setTextColor(Color.WHITE);
+            r.setTextSize(15);
+            r.setTag(ts[i][0]);
+            tipos.addView(r);
+            if (ts[i][0].equals(Fondo.tipo(this))) r.setChecked(true);
+        }
+        tipos.setOnCheckedChangeListener((g, id) -> {
+            p.edit().putString("tipo", (String) g.findViewById(id).getTag()).apply();
+            fotos = new ArrayList<>();
+            vista = null;
+            imagen.setImageDrawable(null);
+            pie.setText("Cargando…");
+            cargar();
+        });
+        col.addView(tipos);
+
         TextView sec = texto("Cambio automático", 13, Color.GRAY);
         sec.setPadding(0, dp(26), 0, dp(4));
         col.addView(sec);
 
         final RadioGroup grupo = new RadioGroup(this);
-        String[][] modos = {{"semana", "La foto nueva de cada sábado"}, {"diario", "Una foto distinta cada día"}, {"manual", "No cambiar sola"}};
+        String[][] modos = {{"semana", "La foto más nueva, en cuanto se publique"}, {"diario", "Una foto distinta cada día"}, {"manual", "No cambiar sola"}};
         String modo = p.getString("modo", "semana");
         for (int i = 0; i < modos.length; i++) {
             RadioButton r = new RadioButton(this);
@@ -137,7 +163,7 @@ public class MainActivity extends Activity {
         bloqueo.setLayoutParams(lb);
         col.addView(bloqueo);
 
-        TextView nota = texto("La foto se muestra siempre entera, con bandas negras arriba y abajo.", 13, Color.GRAY);
+        TextView nota = texto("La foto se muestra siempre entera, sin recortes; si no encaja, con bandas negras.", 13, Color.GRAY);
         nota.setPadding(0, dp(14), 0, 0);
         col.addView(nota);
 
@@ -189,7 +215,7 @@ public class MainActivity extends Activity {
     private void mostrar(Fondo.Foto f) {
         vista = f;
         boolean semana = !fotos.isEmpty() && fotos.get(0).id.equals(f.id);
-        pie.setText((semana ? "Foto de la semana · " : "") + f.etiqueta());
+        pie.setText((semana ? "La más nueva · " : "") + f.etiqueta());
         new Thread(() -> {
             try {
                 Bitmap b = Fondo.imagen(this, f);
@@ -209,7 +235,7 @@ public class MainActivity extends Activity {
             try {
                 Fondo.poner(this, f);
                 if (!fotos.isEmpty() && fotos.get(0).id.equals(f.id))
-                    Fondo.prefs(this).edit().putString("semana", f.id).apply();
+                    Fondo.prefs(this).edit().putString(Fondo.claveSemana(this), f.id).apply();
                 msg = "Listo: " + f.titulo;
             } catch (Exception e) {
                 msg = "No se pudo poner el fondo: " + e.getMessage();

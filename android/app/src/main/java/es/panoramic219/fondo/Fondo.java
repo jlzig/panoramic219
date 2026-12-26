@@ -47,6 +47,16 @@ public final class Fondo {
         return c.getSharedPreferences("ajustes", Context.MODE_PRIVATE);
     }
 
+    /** "verticales" (por defecto) u "horizontales". */
+    public static String tipo(Context c) {
+        return prefs(c).getString("tipo", "verticales");
+    }
+
+    /** Clave de la última "foto nueva" vista, separada por tipo de foto. */
+    public static String claveSemana(Context c) {
+        return "semana_" + tipo(c);
+    }
+
     // ---------- red ----------
 
     static byte[] bajar(String url) throws Exception {
@@ -70,7 +80,10 @@ public final class Fondo {
 
     public static List<Foto> catalogo(Context c) throws Exception {
         String json = new String(bajar(DATOS + "?t=" + System.currentTimeMillis()), "UTF-8");
-        JSONArray arr = new JSONObject(json).getJSONArray("fotos");
+        JSONObject raiz = new JSONObject(json);
+        // Por defecto las panorámicas verticales (9:21), que encajan en la pantalla del móvil.
+        JSONArray arr = "horizontales".equals(tipo(c)) ? null : raiz.optJSONArray("verticales");
+        if (arr == null || arr.length() == 0) arr = raiz.getJSONArray("fotos");
         List<Foto> lista = new ArrayList<>();
         for (int i = 0; i < arr.length(); i++) {
             JSONObject o = arr.getJSONObject(i);
@@ -150,9 +163,9 @@ public final class Fondo {
         if (fotos.isEmpty()) return false;
         if ("semana".equals(modo)) {
             Foto ultima = fotos.get(0);
-            if (ultima.id.equals(p.getString("semana", ""))) return false;
+            if (ultima.id.equals(p.getString(claveSemana(c), ""))) return false;
             poner(c, ultima);
-            p.edit().putString("semana", ultima.id).apply();
+            p.edit().putString(claveSemana(c), ultima.id).apply();
             return true;
         }
         // "diario": una al azar cada 24 h

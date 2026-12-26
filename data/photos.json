@@ -1,9 +1,43 @@
 {
  "site": "Panoramic 21:9",
  "autor": "José Luis Díaz Carrero",
- "actualizado": "2026-12-20 12:58",
+ "actualizado": "2026-12-26 08:00",
  "hdBase": "hd/",
  "fotos": [
+  {
+   "id": "pasajes",
+   "file": "pasajes.jpg",
+   "titulo": "pasajes",
+   "descripcion": null,
+   "lugar": "Pasaia, Guipúzcoa",
+   "ciudad": "Pasaia",
+   "region": "País Vasco",
+   "pais": "España",
+   "fecha": "2025-10-24",
+   "gps": [
+    43.32787,
+    -1.921317
+   ],
+   "etiquetas": [
+    "noche",
+    "pasaia",
+    "pasajes",
+    "puerto"
+   ],
+   "exif": {
+    "camara": "Canon EOS 6D",
+    "objetivo": "EF16-35mm f/4L IS USM",
+    "focal": "35 mm",
+    "apertura": "f/4",
+    "exposicion": "3 s",
+    "iso": "ISO 100"
+   },
+   "w": 3440,
+   "h": 1474,
+   "orden": 0,
+   "alt": "Fotografía panorámica: pasajes, Pasaia, Guipúzcoa",
+   "publicada": "2026-12-26"
+  },
   {
    "id": "riabarquero",
    "file": "riabarquero.jpg",
@@ -34,7 +68,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 0,
+   "orden": 1,
    "alt": "Fotografía panorámica: Ría del Barquero, Mañón, provincia de La Coruña",
    "publicada": "2026-12-19"
   },
@@ -67,7 +101,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 1,
+   "orden": 2,
    "alt": "Fotografía panorámica: Playa de Ris, Noja, Noja, Cantabria",
    "publicada": "2026-12-12"
   },
@@ -98,7 +132,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 2,
+   "orden": 3,
    "alt": "Fotografía panorámica: Fragas do Eume, A Capela, Provincia de La Coruña",
    "publicada": "2026-12-05"
   },
@@ -130,7 +164,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 3,
+   "orden": 4,
    "alt": "Fotografía panorámica: Abbadia, Hendaya, Moleres-Sopite, Hendaya, Pirineos Atlánticos",
    "publicada": "2026-11-28"
   },
@@ -162,7 +196,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 4,
+   "orden": 5,
    "alt": "Fotografía panorámica: Gaviota en Almuñécar, Almuñécar, provincia de Granada",
    "publicada": "2026-11-21"
   },
@@ -194,7 +228,7 @@
    },
    "w": 3440,
    "h": 1352,
-   "orden": 5,
+   "orden": 6,
    "alt": "Fotografía panorámica: Playa de San Vicente de la Barquera, San Vicente de la Barquera, Cantabria",
    "publicada": "2026-11-07"
   },
@@ -226,7 +260,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 6,
+   "orden": 7,
    "alt": "Fotografía panorámica: Plaza del Castillo invernal, Casco Antiguo, Pamplona, Navarra",
    "publicada": "2026-10-24"
   },
@@ -255,7 +289,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 7,
+   "orden": 8,
    "alt": "Fotografía panorámica: Valle de Baztan, Baztan, Navarra",
    "publicada": "2026-10-17"
   },
@@ -287,7 +321,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 8,
+   "orden": 9,
    "alt": "Fotografía panorámica: Estaca de Bares, Mañón, provincia de La Coruña",
    "publicada": "2026-10-03"
   },
@@ -319,7 +353,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 9,
+   "orden": 10,
    "alt": "Fotografía panorámica: El banco de Loiba, Ortigueira, Provincia de La Coruña",
    "publicada": "2026-09-26"
   },
@@ -353,7 +387,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 10,
+   "orden": 11,
    "alt": "Fotografía panorámica: El Ebro en Móra, Móra la Nova, provincia de Tarragona",
    "publicada": "2026-09-19"
   },
@@ -385,7 +419,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 11,
+   "orden": 12,
    "alt": "Fotografía panorámica: Tower Bridge, Londres, Inglaterra",
    "publicada": "2026-09-12"
   },
@@ -417,7 +451,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 12,
+   "orden": 13,
    "alt": "Fotografía panorámica: Ría de San Vicente de la Barquera, San Vicente de la Barquera, Cantabria",
    "publicada": "2026-08-29"
   },
@@ -446,7 +480,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 13,
+   "orden": 14,
    "alt": "Fotografía panorámica: Sant Joan, Móra d'Ebre, Móra d'Ebre, provincia de Tarragona",
    "publicada": "2026-08-22"
   },
@@ -478,7 +512,7 @@
    },
    "w": 3440,
    "h": 1680,
-   "orden": 14,
+   "orden": 15,
    "alt": "Fotografía panorámica: Plaza del Castillo nevada, Casco Antiguo, Pamplona, Navarra",
    "publicada": "2026-08-15"
   },
@@ -511,7 +545,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 15,
+   "orden": 16,
    "alt": "Fotografía panorámica: Laguna de la Tancada, Amposta, provincia de Tarragona",
    "publicada": "2026-08-08"
   },
@@ -547,7 +581,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 16,
+   "orden": 17,
    "alt": "Fotografía panorámica: Olas en Gros, Donostia, Guipúzcoa",
    "publicada": "2026-08-06"
   },
@@ -579,7 +613,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 17,
+   "orden": 18,
    "alt": "Fotografía panorámica: Cabo Ortegal, Cariño, provincia de La Coruña",
    "publicada": "2026-08-06"
   },
@@ -610,7 +644,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 18,
+   "orden": 19,
    "alt": "Fotografía panorámica: Colmenar de Oreja, Colmenar de Oreja, Madrid",
    "publicada": "2026-07-18"
   },
@@ -644,7 +678,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 19,
+   "orden": 20,
    "alt": "Fotografía panorámica: Puerto de Bares, Mañón, provincia de La Coruña",
    "publicada": "2026-07-04"
   },
@@ -677,7 +711,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 20,
+   "orden": 21,
    "alt": "Fotografía panorámica: El Congreso al anochecer, Centro, Madrid",
    "publicada": "2026-06-27"
   },
@@ -710,7 +744,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 21,
+   "orden": 22,
    "alt": "Fotografía panorámica: Playa de San Lorenzo, Gijón, Gijón, Asturias",
    "publicada": "2026-06-20"
   },
@@ -746,7 +780,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 22,
+   "orden": 23,
    "alt": "Fotografía panorámica: Desembocadura del Urumea, Centro, Donostia, Guipúzcoa",
    "publicada": "2026-06-13"
   },
@@ -779,7 +813,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 23,
+   "orden": 24,
    "alt": "Fotografía panorámica: Os Aguillóns, Cabo Ortegal, Cariño, Provincia de La Coruña",
    "publicada": "2026-06-12"
   },
@@ -811,7 +845,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 24,
+   "orden": 25,
    "alt": "Fotografía panorámica: Cueva de Zugarramurdi, Zugarramurdi, Navarra",
    "publicada": "2026-06-12"
   },
@@ -843,7 +877,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 25,
+   "orden": 26,
    "alt": "Fotografía panorámica: La concha message, Centro, Donostia, Guipúzcoa",
    "publicada": "2026-05-30"
   },
@@ -874,7 +908,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 26,
+   "orden": 27,
    "alt": "Fotografía panorámica: Colmenar de Oreja, Colmenar de Oreja, Madrid",
    "publicada": "2026-05-23"
   },
@@ -903,7 +937,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 27,
+   "orden": 28,
    "alt": "Fotografía panorámica: Elciego y el Marqués de Riscal, Elciego, Álava",
    "publicada": "2026-05-07"
   },
@@ -935,7 +969,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 28,
+   "orden": 29,
    "alt": "Fotografía panorámica: Plaza Mayor de Colmenar de Oreja, Colmenar de Oreja, Madrid",
    "publicada": "2026-05-07"
   },
@@ -969,7 +1003,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 29,
+   "orden": 30,
    "alt": "Fotografía panorámica: Carrera de San Jerónimo, Centro, Madrid",
    "publicada": "2026-05-07"
   },
@@ -1000,7 +1034,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 30,
+   "orden": 31,
    "alt": "Fotografía panorámica: Garrick Street, Westminster, Londres, Inglaterra",
    "publicada": "2026-05-07"
   },
@@ -1034,7 +1068,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 31,
+   "orden": 32,
    "alt": "Fotografía panorámica: Navidad en la Puerta del Sol, Centro, Madrid",
    "publicada": "2026-05-07"
   },
@@ -1066,7 +1100,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 32,
+   "orden": 33,
    "alt": "Fotografía panorámica: Puerto de Bares, Mañón, provincia de La Coruña",
    "publicada": "2026-05-07"
   },
@@ -1098,7 +1132,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 33,
+   "orden": 34,
    "alt": "Fotografía panorámica: La Concha y el castillo de la Mota, Donostia, San Sebastián, Guipúzcoa",
    "publicada": "2026-05-07"
   },
@@ -1130,7 +1164,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 34,
+   "orden": 35,
    "alt": "Fotografía panorámica: Ría del Barquero, Mañón, Provincia de La Coruña",
    "publicada": "2026-03-07"
   },
@@ -1162,7 +1196,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 35,
+   "orden": 36,
    "alt": "Fotografía panorámica: El Semáforo de Bares, Mañón, Provincia de La Coruña",
    "publicada": "2026-02-28"
   },
@@ -1193,7 +1227,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 36,
+   "orden": 37,
    "alt": "Fotografía panorámica: Trafalgar Square, Westminster, Londres, Inglaterra",
    "publicada": "2026-02-21"
   },
@@ -1225,7 +1259,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 37,
+   "orden": 38,
    "alt": "Fotografía panorámica: O Picón, Ortigueira, Ortigueira, provincia de La Coruña",
    "publicada": "2026-02-14"
   },
@@ -1257,7 +1291,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 38,
+   "orden": 39,
    "alt": "Fotografía panorámica: Embarcadero de Ortigueira, Ortigueira, provincia de La Coruña",
    "publicada": "2026-02-07"
   },
@@ -1289,7 +1323,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 39,
+   "orden": 40,
    "alt": "Fotografía panorámica: París de noche, VII Distrito de París, París",
    "publicada": "2026-01-31"
   },
@@ -1325,7 +1359,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 40,
+   "orden": 41,
    "alt": "Fotografía panorámica: Bajamar San Sebastian, Donostia, Guipúzcoa",
    "publicada": "2026-01-24"
   },
@@ -1357,7 +1391,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 41,
+   "orden": 42,
    "alt": "Fotografía panorámica: Fuegos de San Fermín, Ciudadela, Pamplona, Navarra",
    "publicada": "2026-01-17"
   },
@@ -1393,7 +1427,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 42,
+   "orden": 43,
    "alt": "Fotografía panorámica: Gros y el monte Ulía, Donostia, Guipúzcoa",
    "publicada": "2026-01-12"
   },
@@ -1428,7 +1462,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 43,
+   "orden": 44,
    "alt": "Fotografía panorámica: Nieve en el Arga, San Jorge, Pamplona, Navarra",
    "publicada": "2026-01-12"
   },
@@ -1461,7 +1495,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 44,
+   "orden": 45,
    "alt": "Fotografía panorámica: Santa María la Mayor, Colmenar de Oreja, Colmenar de Oreja, Madrid",
    "publicada": "2026-01-12"
   },
@@ -1496,7 +1530,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 45,
+   "orden": 46,
    "alt": "Fotografía panorámica: Río Eume, Fragas do Eume, Monfero, Provincia de La Coruña",
    "publicada": "2026-01-12"
   },
@@ -1530,7 +1564,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 46,
+   "orden": 47,
    "alt": "Fotografía panorámica: Roque Nublo, Tejeda, Provincia de Las Palmas",
    "publicada": "2026-01-12"
   },
@@ -1556,7 +1590,7 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 47,
+   "orden": 48,
    "alt": "Fotografía panorámica: Picos de Europa desde San Vicente, San Vicente de la Barquera, Cantabria",
    "publicada": "2026-01-12"
   },
@@ -1592,109 +1626,78 @@
    },
    "w": 3440,
    "h": 1474,
-   "orden": 48,
+   "orden": 49,
    "alt": "Fotografía panorámica: La Concha al anochecer, Donostia, San Sebastián, Guipúzcoa",
    "publicada": "2026-01-12"
   }
  ],
  "verticales": [
   {
-   "id": "zumaia",
-   "file": "zumaia.jpg",
-   "titulo": "Zumaia",
+   "id": "20260626-mg-4216-pano",
+   "file": "20260626__MG_4216-Pano.jpg",
+   "titulo": "Elevador de  Santa Justa",
    "descripcion": null,
-   "lugar": "Zumaia, Guipúzcoa",
-   "ciudad": "Zumaia",
-   "region": "País Vasco",
-   "pais": "España",
-   "fecha": "2015-07-26",
+   "lugar": "Sacramento, Lisboa, Distrito de Lisboa",
+   "ciudad": "Lisboa",
+   "region": "Distrito de Lisboa",
+   "pais": "Portugal",
+   "fecha": "2026-06-26",
    "gps": [
-    43.299118,
-    -2.26138
+    38.712237,
+    -9.13991
    ],
    "etiquetas": [
-    "playa",
-    "vertical",
-    "zumaia"
+    "ascensor",
+    "elevador",
+    "lisboa",
+    "santa justa"
    ],
    "exif": {
-    "camara": "Canon EOS 50D",
-    "objetivo": "EF50mm f/1.8 II",
-    "focal": "50 mm",
-    "apertura": "f/10",
-    "exposicion": "1/200 s",
-    "iso": "ISO 200"
+    "camara": "Canon EOS 6D",
+    "objetivo": "EF24-70mm f/4L IS USM",
+    "focal": "70 mm",
+    "apertura": "f/5.6",
+    "exposicion": "1/180 s",
+    "iso": "ISO 100"
    },
    "w": 1474,
    "h": 3440,
    "orden": 0,
    "vertical": true,
-   "alt": "Fotografía panorámica vertical: Zumaia, Zumaia, Guipúzcoa",
-   "publicada": "2026-12-20"
+   "alt": "Fotografía panorámica vertical: Elevador de  Santa Justa, Sacramento, Lisboa, Distrito de Lisboa",
+   "publicada": "2026-12-26"
   },
   {
-   "id": "20261023-mg-5400-hdr",
-   "file": "20261023__MG_5400-HDR.jpg",
-   "titulo": "Donostia · Centro",
+   "id": "20260626-mg-4134-hdr",
+   "file": "20260626__MG_4134-HDR.jpg",
+   "titulo": "Lisboa · São Nicolau",
    "descripcion": null,
-   "lugar": "Donostia, Guipúzcoa",
-   "ciudad": "Donostia",
-   "region": "País Vasco",
-   "pais": "España",
-   "fecha": "2026-10-23",
+   "lugar": "Lisboa, Distrito de Lisboa",
+   "ciudad": "Lisboa",
+   "region": "Distrito de Lisboa",
+   "pais": "Portugal",
+   "fecha": "2026-06-26",
    "gps": [
-    43.317693,
-    -1.980245
+    38.708208,
+    -9.13709
    ],
    "etiquetas": [
-    "vertical"
+    "lisboa"
    ],
    "exif": {
     "camara": "Canon EOS 6D",
-    "objetivo": "EF50mm f/1.8 II",
-    "focal": "50 mm",
-    "apertura": "f/1.8",
-    "exposicion": "1/125 s",
-    "iso": "ISO 1600"
+    "objetivo": "EF16-35mm f/4L IS USM",
+    "focal": "16 mm",
+    "apertura": "f/13",
+    "exposicion": "1/350 s",
+    "iso": "ISO 100"
    },
    "w": 1474,
    "h": 3440,
    "orden": 1,
    "vertical": true,
-   "alt": "Fotografía panorámica vertical: Donostia · Centro, Donostia, Guipúzcoa",
-   "publicada": "2026-12-20"
-  },
-  {
-   "id": "20260201-mg-3731-pano",
-   "file": "20260201__MG_3731-Pano.jpg",
-   "titulo": "Laruns",
-   "descripcion": null,
-   "lugar": "Laruns, Pirineos Atlánticos",
-   "ciudad": "Laruns",
-   "region": "Francia",
-   "pais": "Francia",
-   "fecha": "2026-02-01",
-   "gps": [
-    42.859852,
-    -0.387168
-   ],
-   "etiquetas": [
-    "vertical"
-   ],
-   "exif": {
-    "camara": "Canon EOS 6D",
-    "objetivo": "EF16-35mm f/4L IS USM",
-    "focal": "32 mm",
-    "apertura": "f/13",
-    "exposicion": "1/350 s",
-    "iso": "ISO 200"
-   },
-   "w": 1474,
-   "h": 3440,
-   "orden": 2,
-   "vertical": true,
-   "alt": "Fotografía panorámica vertical: Laruns, Laruns, Pirineos Atlánticos",
-   "publicada": "2026-12-20"
+   "alt": "Fotografía panorámica vertical: Lisboa · São Nicolau, Lisboa, Distrito de Lisboa",
+   "publicada": "2026-12-26"
   },
   {
    "id": "001-2",
@@ -1725,9 +1728,107 @@
    },
    "w": 1474,
    "h": 3440,
-   "orden": 3,
+   "orden": 2,
    "vertical": true,
    "alt": "Fotografía panorámica vertical: Vega de Pas, Vega de Pas, Cantabria",
+   "publicada": "2026-12-20"
+  },
+  {
+   "id": "20260201-mg-3731-pano",
+   "file": "20260201__MG_3731-Pano.jpg",
+   "titulo": "Laruns",
+   "descripcion": null,
+   "lugar": "Laruns, Pirineos Atlánticos",
+   "ciudad": "Laruns",
+   "region": "Francia",
+   "pais": "Francia",
+   "fecha": "2026-02-01",
+   "gps": [
+    42.859852,
+    -0.387168
+   ],
+   "etiquetas": [
+    "vertical"
+   ],
+   "exif": {
+    "camara": "Canon EOS 6D",
+    "objetivo": "EF16-35mm f/4L IS USM",
+    "focal": "32 mm",
+    "apertura": "f/13",
+    "exposicion": "1/350 s",
+    "iso": "ISO 200"
+   },
+   "w": 1474,
+   "h": 3440,
+   "orden": 3,
+   "vertical": true,
+   "alt": "Fotografía panorámica vertical: Laruns, Laruns, Pirineos Atlánticos",
+   "publicada": "2026-12-20"
+  },
+  {
+   "id": "20261023-mg-5400-hdr",
+   "file": "20261023__MG_5400-HDR.jpg",
+   "titulo": "Donostia · Centro",
+   "descripcion": null,
+   "lugar": "Donostia, Guipúzcoa",
+   "ciudad": "Donostia",
+   "region": "País Vasco",
+   "pais": "España",
+   "fecha": "2026-10-23",
+   "gps": [
+    43.317693,
+    -1.980245
+   ],
+   "etiquetas": [
+    "vertical"
+   ],
+   "exif": {
+    "camara": "Canon EOS 6D",
+    "objetivo": "EF50mm f/1.8 II",
+    "focal": "50 mm",
+    "apertura": "f/1.8",
+    "exposicion": "1/125 s",
+    "iso": "ISO 1600"
+   },
+   "w": 1474,
+   "h": 3440,
+   "orden": 4,
+   "vertical": true,
+   "alt": "Fotografía panorámica vertical: Donostia · Centro, Donostia, Guipúzcoa",
+   "publicada": "2026-12-20"
+  },
+  {
+   "id": "zumaia",
+   "file": "zumaia.jpg",
+   "titulo": "Zumaia",
+   "descripcion": null,
+   "lugar": "Zumaia, Guipúzcoa",
+   "ciudad": "Zumaia",
+   "region": "País Vasco",
+   "pais": "España",
+   "fecha": "2015-07-26",
+   "gps": [
+    43.299118,
+    -2.26138
+   ],
+   "etiquetas": [
+    "playa",
+    "vertical",
+    "zumaia"
+   ],
+   "exif": {
+    "camara": "Canon EOS 50D",
+    "objetivo": "EF50mm f/1.8 II",
+    "focal": "50 mm",
+    "apertura": "f/10",
+    "exposicion": "1/200 s",
+    "iso": "ISO 200"
+   },
+   "w": 1474,
+   "h": 3440,
+   "orden": 5,
+   "vertical": true,
+   "alt": "Fotografía panorámica vertical: Zumaia, Zumaia, Guipúzcoa",
    "publicada": "2026-12-20"
   },
   {
@@ -1757,7 +1858,7 @@
    },
    "w": 1474,
    "h": 3440,
-   "orden": 4,
+   "orden": 6,
    "vertical": true,
    "alt": "Fotografía panorámica vertical: Baztan, Baztan, Navarra",
    "publicada": "2026-12-20"
